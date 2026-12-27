@@ -1,0 +1,22 @@
+{
+  "name": "@stillflow/ts-plugin",
+  "version": "0.1.0",
+  "description": "TypeScript Language Service plugin for Stillflow ($define, $root/$self, and type-safe <for> inference)",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "typescript": ">=5.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  },
+  "license": "MIT"
+}

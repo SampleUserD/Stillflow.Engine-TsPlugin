@@ -94,6 +94,6 @@ mount_app(document.body)
 - Supported on TypeScript 5.x and 6.x (tsserver on Node.js).
 - Native Go-based TypeScript 7 (tsgo) does not execute JavaScript tsserver plugins; for TS 7 environments, use @stillflow/compiler/jsx-runtime directly.
 
-License
+## License
 
 MIT

@@ -7,8 +7,8 @@ It provides native IDE diagnostics, type inference, semantic syntax highlighting
 
 ## Features
 
-- Reactive Macro Inference ($define):
-	- Transforms $define($root, name, init) and $define($self, name, init) into length-preserving virtual let name = (init) declarations inside tsserver, giving reactive variables full type inference, generic support, and autocompletion.
+- Reactive Macro Inference (`$define`):
+	- Transforms `$define($root, name, init)` and `$define($self, name, init)` into length-preserving virtual `let name = (init)` declarations inside tsserver, giving reactive variables full type inference, generic support, and autocompletion.
 - Type-Safe Loop Inference (<for>):
 	- Rewrites `<for each={collection} as={item} index={idx}>` into a typed generic helper (`__sfFor`) powered by `InferItem<C>` from `@stillflow/compiler/jsx-runtime`, automatically inferring the element type for item and number for idx.
 - Exact Semantic Token & Diagnostic Mapping:
